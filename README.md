@@ -5,7 +5,6 @@ A comprehensive IoT-based smart parking system that uses computer vision to dete
 ![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)
 ![OpenCV](https://img.shields.io/badge/OpenCV-4.0+-green.svg)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-Compatible-red.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ## 📋 Table of Contents
 
@@ -20,8 +19,6 @@ A comprehensive IoT-based smart parking system that uses computer vision to dete
 - [How It Works](#how-it-works)
 - [Data Visualization](#data-visualization)
 - [Troubleshooting](#troubleshooting)
-- [Contributing](#contributing)
-- [License](#license)
 - [Acknowledgments](#acknowledgments)
 
 ## ✨ Features
@@ -309,15 +306,6 @@ tesseract image.jpg output
 - Ensure 15-second delay between uploads
 - Verify ThingSpeak channel configuration
 
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
 
 ## 🙏 Acknowledgments
 
@@ -325,10 +313,6 @@ Contributions are welcome! Please follow these steps:
 - **Tesseract OCR** - Google's open-source OCR engine
 - **ThingSpeak** - MathWorks IoT platform
 - **Raspberry Pi Foundation** - For affordable embedded computing
-
-## 📧 Contact
-
-For questions or support, please open an issue on GitHub.
 
 ---
 
